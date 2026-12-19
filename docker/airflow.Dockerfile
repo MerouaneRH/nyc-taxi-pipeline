@@ -1,5 +1,5 @@
 # Tag: apache/airflow:2.10.5-python3.12
-FROM apache/airflow@sha256:6499a680a93463846d3a6be980e85d601dc97b0d81e82eed9ef5e5cb9da31b79
+FROM apache/airflow@sha256:027275fd9c9e4a646b4a91e1b2a0cf4cf3bf04b3c6a7f22e7894f1d04ede55f7
 
 # Project deps + dbt live in a dedicated venv so they cannot clash with
 # Airflow's constrained dependency set. DAG tasks call /opt/venv/bin/*.
